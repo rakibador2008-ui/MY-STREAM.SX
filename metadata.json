@@ -1,0 +1,6 @@
+{
+  "name": "My Stream",
+  "description": "Extension-based native Android media streaming client built with Jetpack Compose and Media3 ExoPlayer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

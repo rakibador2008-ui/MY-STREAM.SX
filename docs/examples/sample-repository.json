@@ -1,0 +1,22 @@
+{
+  "name": "My Stream Sample HTTPS Repository",
+  "description": "Example declarative HTTPS repository manifest compatible with My Stream API v1.",
+  "version": 1,
+  "author": "My Stream Docs",
+  "manifestVersion": 1,
+  "apiVersion": 1,
+  "providers": [
+    {
+      "id": "example.open.commons",
+      "internalName": "OpenCommonsFeed",
+      "name": "Open Commons Feed (Example)",
+      "version": 1,
+      "apiVersion": 1,
+      "description": "Declarative HTTPS JSON catalog pointing to sample-feed.json.",
+      "author": "My Stream Docs",
+      "language": "en",
+      "categories": ["Movies", "Series", "Animation"],
+      "feedUrl": "https://example.com/mystream/sample-feed.json"
+    }
+  ]
+}

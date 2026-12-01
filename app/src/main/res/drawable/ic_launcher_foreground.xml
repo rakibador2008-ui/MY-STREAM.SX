@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Bold crimson rounded badge container inside 66dp safe zone (21..87) -->
+    <path
+        android:fillColor="#E50914"
+        android:pathData="M34,26 L74,26 C78.4,26 82,29.6 82,34 L82,74 C82,78.4 78.4,82 74,82 L34,82 C29.6,82 26,78.4 26,74 L26,34 C26,29.6 29.6,26 34,26 Z" />
+    <!-- Crisp white geometric play triangle -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M43,39 L43,69 L68,54 Z" />
+    <!-- Accent stream pulse bar on right -->
+    <path
+        android:fillColor="#FFD1D5"
+        android:pathData="M71,41 L75,41 L75,67 L71,67 Z" />
+</vector>
